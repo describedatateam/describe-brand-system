@@ -159,7 +159,7 @@ def t3():
     save('t3-5', page(f"""<div class=lbl>Data Diagnostic</div>
       <h2 style='margin-top:30px'>Send us one export.<br><span>We send back the fixes.</span></h2>
       <div class=rule style='margin:56px 0 30px;background:#1C3566'></div>
-      <p>One week. An issues log, a cleaned sample and a plan. The fee comes off the build if you go ahead.</p>
+      <p>One week. An issues log, a cleaned sample and a plan. Start with a free 20-minute call.</p>
       <div style='margin-top:40px'><span class=chip style='color:{OFF}'>describe.team</span></div>""", dark=True, n=5, total=T))
 
 # ---------- T4 GRID NOTEBOOK (ref: "Build a Strong Personal Brand") ----------
@@ -198,10 +198,10 @@ def t5():
         save(f't5-{k + 2}', page(f"""<div style='display:flex;justify-content:space-between'><div class=lbl>{d}</div><div class=lbl>Step {k + 1} of 3</div></div>
           <div class=rule style='margin:26px 0 0'></div><h2 style='margin-top:auto;font-size:92px'>{h}</h2>
           <p style='margin-top:40px;max-width:840px;margin-bottom:80px'>{p_}</p>""", n=k + 2, total=T))
-    save('t5-5', page(f"""<div class=lbl>Price</div>
-      <div class=num style='margin-top:60px;font-size:190px;letter-spacing:-5px'>$300–500</div>
-      <h2 style='margin-top:40px'>Comes off the build<br><span>if you go ahead in 30 days.</span></h2>
-      <p style='margin-top:40px'>Book a free call at describe.team</p>""", dark=True, n=5, total=T))
+    save('t5-5', page(f"""<div class=lbl>Next step</div>
+      <h2 style='margin-top:auto;font-size:92px'>Book a free<br><span>20-minute call.</span></h2>
+      <p style='margin-top:40px;max-width:840px'>We look at one of your reports together and tell you where the weeks go. No preparation needed.</p>
+      <div style='margin:50px 0 80px'><span class=chip style='color:#F6F8FC'>describe.team</span></div>""", dark=True, n=5, total=T))
 
 if __name__ == '__main__':
     os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
